@@ -1,0 +1,109 @@
+:root {
+  --blue-dark: #0a2a43;
+  --blue-main: #1e90ff;
+  --blue-light: #cde6ff;
+  --white: #ffffff;
+  --black: #000000;
+}
+
+/* استدعاء خط عربي */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Tajawal', sans-serif; /* الخط العربي */
+  line-height: 1.8;
+  font-size: 18px;
+  color: var(--white);
+  background: linear-gradient(to bottom right, var(--blue-dark), var(--black), var(--blue-main), var(--white));
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* شريط علوي */
+header {
+  background: linear-gradient(to right, var(--blue-dark), var(--blue-main));
+  color: var(--white);
+  text-align: center;
+  padding: 15px;
+  font-size: 22px;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* الحاوية الرئيسية */
+.main {
+  display: flex;
+  flex: 1;
+}
+
+/* شريط جانبي */
+nav {
+  background: rgba(0,0,0,0.6);
+  min-width: 200px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--blue-light);
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: rgba(255,255,255,0.15);
+  color: var(--white);
+}
+
+/* المحتوى */
+.content {
+  flex: 1;
+  padding: 30px;
+}
+
+.card {
+  background: rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  color: var(--blue-light);
+}
+
+/* الفوتر */
+footer {
+  background: rgba(0,0,0,0.7);
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  color: var(--blue-light);
+}
+
+/* الاستجابة للشاشات الصغيرة */
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+  }
+  nav {
+    flex-direction: row;
+    justify-content: center;
+    min-width: 100%;
+  }
+}
